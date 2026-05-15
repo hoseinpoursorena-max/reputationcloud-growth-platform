@@ -6,7 +6,6 @@ import {
   Copy,
   ExternalLink,
   Image as ImageIcon,
-  Menu,
   ShieldAlert,
   Star
 } from "lucide-react";
@@ -23,39 +22,6 @@ import {
 } from "@/lib/data";
 
 type Icon = ComponentType<{ className?: string }>;
-
-export function Header() {
-  return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#07111f] shadow-[0_1px_0_rgba(255,255,255,0.04)]">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-3 text-white">
-          <span className="grid h-9 w-9 place-items-center rounded-lg border border-trust-500/50 bg-trust-500/15 text-sm font-semibold text-trust-500">
-            RC
-          </span>
-          <span className="text-lg font-semibold tracking-wide">ReputationCloud</span>
-        </Link>
-        <nav className="hidden items-center gap-1 text-sm text-slate-200 lg:flex">
-          {navItems.map((item) => (
-            <Link key={item.href} href={item.href} className="rounded-lg px-3 py-2 transition hover:bg-white/[0.06] hover:text-white">
-              {item.label}
-            </Link>
-          ))}
-        </nav>
-        <div className="hidden items-center gap-3 md:flex">
-          <Link href="/kontakt" className="rounded-lg px-3 py-2 text-sm font-medium text-slate-200 transition hover:bg-white/[0.06] hover:text-white">
-            Kontakt
-          </Link>
-          <CTAButton href="/reputation-check" size="sm">
-            Reputation Check
-          </CTAButton>
-        </div>
-        <button className="grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-white lg:hidden" aria-label="Navigation">
-          <Menu className="h-5 w-5" />
-        </button>
-      </div>
-    </header>
-  );
-}
 
 export function Footer() {
   return (

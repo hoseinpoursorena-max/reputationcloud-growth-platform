@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Footer, Header, JsonLd } from "@/components/ui";
+import { Header } from "@/components/Header";
+import { Footer, JsonLd } from "@/components/ui";
 import { organizationSchema } from "@/lib/seo";
 import { site } from "@/lib/data";
 
