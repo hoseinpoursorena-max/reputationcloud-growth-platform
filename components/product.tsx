@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { AlertTriangle, ArrowRight, BarChart3, CheckCircle2, CircleDot, ClipboardList, Gauge, Layers3, LineChart, MapPinned, MessageSquareWarning, Radar, Sparkles, Target, Users } from "lucide-react";
+import { siBookingdotcom, siFacebook, siGoogle, siInstagram, siKununu, siTiktok, siTripadvisor, siTrustpilot, siX, siYelp, siYoutube } from "simple-icons";
 import { actionBoard, commandMetrics, competitorIntelligence, featureSystemSteps, locationRisks, reportBlocks, signalFeed } from "@/lib/data";
 import { AIBriefGenerator } from "./AIBriefGenerator";
+import { BrandLogoBadge } from "./BrandLogoBadge";
 
 function riskClasses(risk: string) {
   if (risk === "urgent" || risk === "critical" || risk === "hoch") return "border-red-300 bg-red-50 text-red-700";
@@ -117,6 +119,88 @@ export function ThreeStepExplanation() {
           <p className="mt-3 leading-7 text-slate-600">{text}</p>
         </div>
       ))}
+    </div>
+  );
+}
+
+export function MonitoringSourcesSection({ compact = false }: { compact?: boolean }) {
+  const groups = [
+    {
+      title: "Reviews & Local Search",
+      sources: [
+        { name: "Google", category: "Search Signal", iconData: siGoogle },
+        { name: "Google Business Profile", category: "Local Presence", iconData: siGoogle },
+        { name: "Google Reviews", category: "Review Source", iconData: siGoogle },
+        { name: "Yelp", category: "Review Source", iconData: siYelp },
+        { name: "Trustpilot", category: "Review Source", iconData: siTrustpilot },
+        { name: "ProvenExpert", category: "Review Portal" }
+      ]
+    },
+    {
+      title: "Social Media",
+      sources: [
+        { name: "Facebook", category: "Social Signal", iconData: siFacebook },
+        { name: "Instagram", category: "Social Signal", iconData: siInstagram },
+        { name: "TikTok", category: "Social Signal", iconData: siTiktok },
+        { name: "X", category: "Social Signal", iconData: siX },
+        { name: "YouTube", category: "Video Signal", iconData: siYoutube }
+      ]
+    },
+    {
+      title: "Travel, Commerce & Industry Platforms",
+      sources: [
+        { name: "TripAdvisor", category: "Travel Review", iconData: siTripadvisor },
+        { name: "Booking.com", category: "Travel Review", iconData: siBookingdotcom },
+        { name: "Amazon", category: "Commerce Signal" },
+        { name: "Jameda", category: "Healthcare Portal" },
+        { name: "Kununu", category: "Employer Reputation", iconData: siKununu }
+      ]
+    },
+    {
+      title: "Market & Feedback Signals",
+      sources: [
+        { name: "News / Presse", category: "Market Signal" },
+        { name: "Blogs", category: "Web Signal" },
+        { name: "Branchenportale", category: "Industry Signal" },
+        { name: "Internal Feedback", category: "Customer Signal" },
+        { name: "Surveys", category: "Feedback Source" }
+      ]
+    }
+  ];
+
+  return (
+    <div className="mx-auto max-w-7xl">
+      <div className={`${compact ? "mb-8" : "mb-10"} max-w-4xl`}>
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-trust-600">Monitoring-Quellen</p>
+        <h2 className={`${compact ? "text-3xl" : "text-4xl"} font-semibold tracking-tight text-navy-950`}>
+          ReputationCloud beobachtet die Orte, an denen Vertrauen entsteht oder bricht.
+        </h2>
+        <p className="mt-4 leading-8 text-slate-600">
+          Bewertungen, Social Media, Suchergebnisse, Branchenportale, Presse und Feedbackquellen werden zu einem gemeinsamen Lagebild zusammengeführt.
+        </p>
+      </div>
+
+      <div className="grid gap-5 lg:grid-cols-4">
+        {groups.map((group) => (
+          <div key={group.title} className="rounded-2xl border border-slate-200 bg-slate-50 p-4 shadow-sm">
+            <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-navy-950">{group.title}</h3>
+            <div className="mt-4 grid gap-3">
+              {group.sources.map((source) => (
+                <BrandLogoBadge key={source.name} {...source} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="mt-5 grid gap-4 lg:grid-cols-[.9fr_1.1fr]">
+        <p className="rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm leading-6 text-slate-600">
+          Welche Quellen angebunden oder beobachtet werden, hängt vom Paket, der Branche und dem individuellen Setup ab.
+        </p>
+        <p className="rounded-xl border border-trust-500/20 bg-trust-500/10 p-4 text-sm font-medium leading-6 text-navy-950">
+          Der Wert entsteht nicht nur durch das Sammeln der Signale. Entscheidend ist, dass ReputationCloud Muster, Risiken, Wettbewerberdruck und nächste Maßnahmen daraus ableitet.
+        </p>
+      </div>
     </div>
   );
 }

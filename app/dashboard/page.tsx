@@ -1,6 +1,6 @@
 import { AIBriefGenerator } from "@/components/AIBriefGenerator";
 import { CTAButton, JsonLd, Section, SectionHeader } from "@/components/ui";
-import { ActionBoard, CommandCenterMock, CompetitorIntelTable, LocationRiskMatrix, SignalFeedTable } from "@/components/product";
+import { ActionBoard, CommandCenterMock, CompetitorIntelTable, LocationRiskMatrix, MonitoringSourcesSection, SignalFeedTable } from "@/components/product";
 import { breadcrumbSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 
 export const metadata = pageMetadata(
@@ -28,6 +28,10 @@ export default function DashboardPage() {
       </section>
 
       <Section>
+        <MonitoringSourcesSection compact />
+      </Section>
+
+      <Section className="bg-white">
         <SectionHeader eyebrow="Executive Overview" title="Die Lage in sechs Signalen." text="Score, Risiko, Wettbewerberlücke, kritische Alerts, Review-Volumen und Response Health zeigen, wo Aufmerksamkeit nötig ist." />
         <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">
           {[
@@ -47,7 +51,7 @@ export default function DashboardPage() {
         </div>
       </Section>
 
-      <Section className="bg-white">
+      <Section>
         <div className="mx-auto grid max-w-7xl gap-5">
           <SignalFeedTable />
           <CompetitorIntelTable />

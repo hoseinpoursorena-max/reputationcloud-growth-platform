@@ -309,16 +309,13 @@ export function PackageGrid() {
           </div>
           <p className={pkg.highlight ? "text-slate-300" : "text-slate-600"}>{pkg.description}</p>
           <p className={`mt-4 rounded-lg p-4 text-sm font-semibold leading-6 ${pkg.highlight ? "bg-white/8 text-white" : "bg-slate-50 text-navy-950"}`}>
-            {pkg.name === "Standard"
-              ? "Endlich sehen, was öffentlich über Ihr Unternehmen sichtbar ist."
-              : pkg.name === "Growth"
-                ? "Aus Bewertungen und Feedback werden Prozesse, Reports und Maßnahmen."
-                : "Reputation wird als Managementsystem über Standorte, Teams und Risiken gesteuert."}
+            {pkg.value}
           </p>
           <div className="my-6">
             <div className={pkg.highlight ? "text-sm text-slate-400" : "text-sm text-slate-500"}>{pkg.setup}</div>
             <div className="text-3xl font-semibold">{pkg.price}</div>
           </div>
+          <p className={`mb-4 text-sm font-semibold ${pkg.highlight ? "text-trust-500" : "text-trust-700"}`}>{pkg.includesLabel}</p>
           <ul className="space-y-3 text-sm">
             {pkg.includes.map((item) => (
               <li key={item} className="flex gap-3">

@@ -1,4 +1,5 @@
 import { LeadForm, Section, JsonLd } from "@/components/ui";
+import { MonitoringSourcesSection } from "@/components/product";
 import { pageMetadata, serviceSchema } from "@/lib/seo";
 
 export const metadata = pageMetadata(
@@ -21,6 +22,9 @@ export default function ReputationCheckPage() {
           </p>
         </div>
       </section>
+      <Section className="bg-white">
+        <MonitoringSourcesSection compact />
+      </Section>
       <Section>
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.8fr_1.2fr]">
           <div className="rounded-2xl bg-navy-950 p-7 text-white">
@@ -43,4 +47,3 @@ export default function ReputationCheckPage() {
     </main>
   );
 }
-

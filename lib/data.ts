@@ -273,6 +273,21 @@ export const homeFaqs = [
       "ReputationCloud ist ein Reputation-Intelligence-System für Unternehmen, die Bewertungen, Feedback, Wettbewerberdruck und Vertrauensrisiken zentral sehen, verstehen und in Maßnahmen übersetzen möchten."
   },
   {
+    question: "Welche Plattformen kann ReputationCloud beobachten?",
+    answer:
+      "ReputationCloud kann Signale aus Google Business, Bewertungsplattformen, Social Media, Branchenportalen, Pressequellen, Blogs und internen Feedbackprozessen zusammenführen."
+  },
+  {
+    question: "Sind alle Quellen in jedem Paket enthalten?",
+    answer:
+      "Nein. Welche Quellen genutzt werden, hängt von Branche, Paket, Verfügbarkeit und individuellem Setup ab."
+  },
+  {
+    question: "Was ist der Unterschied zwischen Monitoring und Reputationssteuerung?",
+    answer:
+      "Monitoring zeigt, was passiert. Reputationssteuerung bewertet Muster, priorisiert Risiken und übersetzt Signale in Prozesse, Reports und Maßnahmen."
+  },
+  {
     question: "Ist ReputationCloud nur ein Review Monitoring Tool?",
     answer:
       "Nein. Review Monitoring ist nur ein Teil. ReputationCloud verbindet Signale, Wettbewerber, Standorte, Risiko-Frühwarnung, Reports und Maßnahmenlisten zu einem Management-Lagebild."
@@ -286,6 +301,11 @@ export const homeFaqs = [
     question: "Für wen eignet sich ReputationCloud?",
     answer:
       "Für vertrauenssensitive Unternehmen, bei denen Bewertungen, lokale Sichtbarkeit, Wettbewerberwahrnehmung oder Standortleistung direkte Wirkung auf Anfragen, Buchungen, Termine oder Umsatz haben."
+  },
+  {
+    question: "Warum ist Enterprise individuell?",
+    answer:
+      "Enterprise hängt von Standortanzahl, Datenquellen, Integrationen, Rollen, Reporting-Anforderungen und Onboarding-Umfang ab und wird deshalb individuell geplant."
   }
 ];
 
@@ -294,14 +314,22 @@ export const packages = [
     name: "Standard",
     setup: "250 EUR Setup",
     price: "250 EUR / Monat",
-    description: "Fuer kleinere Unternehmen, die Bewertungen, Signale und Sichtbarkeit sauber beobachten moechten.",
+    fit: "Monitoring-Grundlage",
+    description: "Für Unternehmen, die endlich zentral sehen möchten, was öffentlich über sie sichtbar ist.",
+    value: "Monitoring-Grundlage für Bewertungen, Plattformen und erste Warnsignale.",
+    includesLabel: "Enthält:",
     includes: [
       "Reputation Dashboard",
       "Review Monitoring",
-      "Basis Alerts",
+      "Google Business Monitoring",
+      "Social Mention Monitoring",
+      "Portal- und Branchenquellen Monitoring",
+      "Neue Bewertungen im Überblick",
+      "Basis Alerts für kritische Signale",
+      "Einfache Wettbewerberübersicht",
       "Monatliche Zusammenfassung",
-      "Einfacher Wettbewerberblick",
-      "Feedback-Anfrage Vorlagen"
+      "Feedback-Anfrage Vorlagen",
+      "Basis Maßnahmenliste"
     ]
   },
   {
@@ -309,36 +337,46 @@ export const packages = [
     setup: "990 EUR Setup",
     price: "500 EUR / Monat",
     highlight: true,
-    description:
-      "Fuer Unternehmen, die Reputation aktiv verbessern, Reaktionsprozesse strukturieren und Wettbewerber besser verstehen wollen.",
+    fit: "Aktive Reputationssteuerung",
+    description: "Für Unternehmen, die Reputation nicht nur beobachten, sondern aktiv verbessern und strukturieren möchten.",
+    value: "Aus Bewertungen und Feedback werden Prozesse, Reports und konkrete Maßnahmen.",
+    includesLabel: "Alles aus Standard plus:",
     includes: [
-      "Alles aus Standard",
       "Erweiterter Wettbewerbervergleich",
       "Review-Response-Workflow",
       "Feedback-Sammelprozess",
+      "Multi-Plattform Signalbewertung",
+      "Themen- und Sentimentanalyse",
       "Monatlicher Reputation Report",
       "Management Empfehlungen",
-      "Multi-Plattform Monitoring Konzept",
-      "KI-Brief fuer Reports",
-      "Priorisierte Massnahmenliste"
+      "KI-Brief für Reports",
+      "Priorisierte Maßnahmenliste",
+      "Review- und Feedback-Prozess Empfehlungen",
+      "Operative Follow-up Aufgaben"
     ]
   },
   {
     name: "Enterprise",
     setup: "Initial Setup ab 50.000 EUR",
     price: "ab 500 EUR / Monat",
-    description:
-      "Fuer groessere Unternehmen, Filialstrukturen und komplexe Reputationsumgebungen mit individuellen Anforderungen.",
+    fit: "Individuelles Enterprise-System",
+    description: "Für größere Unternehmen, Filialstrukturen und komplexe Reputationsumgebungen mit individuellen Anforderungen.",
+    value: "Reputation wird als Managementsystem über Standorte, Teams und Risiken gesteuert.",
+    includesLabel: "Alles aus Growth plus:",
     includes: [
       "Individuelles Setup",
       "Multi-Location Reputation Cockpit",
+      "Standortvergleich",
       "Custom Alerts",
       "Management Dashboards",
-      "Branch-Vergleiche",
-      "Reporting-Strukturen",
+      "Rollen- und Verantwortlichkeitslogik",
       "Integrationsplanung",
+      "Reporting-Strukturen",
       "Enterprise Support Konzept",
-      "Individuelle Workflows"
+      "Individuelle Workflows",
+      "Onboarding und Training",
+      "Custom Data Sources",
+      "Management- und Standortberichte"
     ]
   }
 ];

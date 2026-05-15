@@ -1,6 +1,6 @@
 import { AIBriefGenerator } from "@/components/AIBriefGenerator";
 import { CTAButton, JsonLd, KurzErklaert, Section, SectionHeader } from "@/components/ui";
-import { CommandCenterMock, FeatureSystemSteps } from "@/components/product";
+import { CommandCenterMock, FeatureSystemSteps, MonitoringSourcesSection } from "@/components/product";
 import { breadcrumbSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 
 export const metadata = pageMetadata(
@@ -39,6 +39,10 @@ export default function FeaturesPage() {
       </Section>
 
       <Section className="bg-white">
+        <MonitoringSourcesSection compact />
+      </Section>
+
+      <Section>
         <SectionHeader eyebrow="Ablauf" title="Sechs Schritte vom Rohsignal zur Maßnahme." />
         <FeatureSystemSteps />
       </Section>

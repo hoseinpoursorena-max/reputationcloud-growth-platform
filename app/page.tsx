@@ -1,6 +1,6 @@
 import { AIBriefGenerator } from "@/components/AIBriefGenerator";
 import { CTAButton, FAQ, IndustryCards, JsonLd, KurzErklaert, PackageGrid, Section, SectionHeader } from "@/components/ui";
-import { CommandCenterMock, DifferentiatorGrid, PillarStoryGrid, ThreeStepExplanation } from "@/components/product";
+import { CommandCenterMock, DifferentiatorGrid, MonitoringSourcesSection, PillarStoryGrid, ThreeStepExplanation } from "@/components/product";
 import { homeFaqs } from "@/lib/data";
 import { breadcrumbSchema, faqSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 
@@ -38,6 +38,17 @@ export default function HomePage() {
           <CommandCenterMock />
         </div>
       </section>
+
+      <Section className="bg-white">
+        <MonitoringSourcesSection />
+      </Section>
+
+      <Section>
+        <KurzErklaert
+          title="Welche Quellen kann ReputationCloud beobachten?"
+          text="ReputationCloud kann Signale aus Bewertungsplattformen, Google Business, Social Media, Branchenportalen, Pressequellen, Blogs und internen Feedbackprozessen zusammenführen. Welche Quellen konkret genutzt werden, hängt von Branche, Paket und Setup ab."
+        />
+      </Section>
 
       <Section className="bg-white">
         <ThreeStepExplanation />
@@ -103,7 +114,11 @@ export default function HomePage() {
       </Section>
 
       <Section className="bg-white">
-        <SectionHeader eyebrow="Pakete" title="Pakete nach Reifegrad Ihrer Reputation." text="Ob erstes Monitoring, aktive Reputationssteuerung oder Enterprise-Cockpit: ReputationCloud wird nach Risiko, Standortstruktur und Entscheidungsbedarf aufgebaut." />
+        <SectionHeader
+          eyebrow="Pakete"
+          title="Pakete, die mit Ihrer Reputationsreife wachsen."
+          text="Starten Sie mit sauberem Monitoring, erweitern Sie zu aktiver Reputationssteuerung und bauen Sie bei Bedarf ein individuelles Enterprise-Cockpit für Standorte, Teams und Management."
+        />
         <PackageGrid />
       </Section>
 

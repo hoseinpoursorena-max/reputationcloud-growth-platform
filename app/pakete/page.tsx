@@ -1,59 +1,34 @@
-import { CTAButton, JsonLd, KurzErklaert, Section, SectionHeader } from "@/components/ui";
-import { breadcrumbSchema, offerCatalogSchema, pageMetadata } from "@/lib/seo";
+import { Check } from "lucide-react";
+import { CTAButton, FAQ, JsonLd, KurzErklaert, Section, SectionHeader } from "@/components/ui";
+import { packages } from "@/lib/data";
+import { breadcrumbSchema, faqSchema, offerCatalogSchema, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Pakete nach Reifegrad Ihrer Reputation",
-  "Standard, Growth und Enterprise Pakete für ReputationCloud nach Sichtbarkeit, aktiver Steuerung und komplexem Management-Cockpit.",
+  "Pakete, die mit Ihrer Reputationsreife wachsen",
+  "Standard schafft Monitoring, Growth ergänzt aktive Reputationssteuerung und Enterprise erweitert ReputationCloud für Standorte, Teams, Integrationen und Management.",
   "/pakete"
 );
 
-const plans = [
+const packageFaqs = [
   {
-    name: "Standard",
-    fit: "Für Unternehmen, die Sichtbarkeit brauchen.",
-    value: "Endlich sehen, was öffentlich über Ihr Unternehmen sichtbar ist.",
-    setup: "250 EUR Setup",
-    price: "250 EUR / Monat",
-    features: [
-      ["Reputation Dashboard", "Sie sehen Score, neue Bewertungen, kritische Signale und einfache Prioritäten an einem Ort."],
-      ["Review Monitoring", "Sie sehen neue Bewertungen zentral, statt Plattformen einzeln prüfen zu müssen."],
-      ["Basis Alerts", "Kritische neue Signale werden sichtbar, bevor sie liegen bleiben."],
-      ["Monatliche Zusammenfassung", "Die wichtigsten Veränderungen werden kompakt für Inhaber oder Management zusammengefasst."],
-      ["Einfacher Wettbewerberblick", "Sie erkennen, ob nahe Wettbewerber sichtbarer, aktueller oder besser bewertet wirken."],
-      ["Feedback-Anfrage Vorlagen", "Positive Kontakte können strukturierter um Feedback gebeten werden."]
-    ]
+    question: "Welche Plattformen kann ReputationCloud beobachten?",
+    answer:
+      "ReputationCloud kann Signale aus Google Business, Bewertungsplattformen, Social Media, Branchenportalen, Pressequellen, Blogs und internen Feedbackprozessen zusammenführen."
   },
   {
-    name: "Growth",
-    fit: "Für Unternehmen, die aktiv verbessern wollen.",
-    value: "Aus Bewertungen und Feedback werden Prozesse, Reports und Maßnahmen.",
-    setup: "990 EUR Setup",
-    price: "500 EUR / Monat",
-    highlight: true,
-    features: [
-      ["Erweiterter Wettbewerbervergleich", "Sie sehen Score, Volumen, Antwortverhalten und Themenvorteile im Vergleich."],
-      ["Review-Response-Workflow", "Kritische Bewertungen werden schneller eingeordnet und mit Antwortlogik versehen."],
-      ["Feedback-Sammelprozess", "Feedback wird nicht dem Zufall überlassen, sondern als wiederholbarer Prozess gedacht."],
-      ["Monatlicher Reputation Report", "Management erhält Lage, Risiken, Wettbewerberdruck und nächste Maßnahmen."],
-      ["Management Empfehlungen", "Aus Signalen entstehen priorisierte Entscheidungen statt nur Datenpunkte."],
-      ["KI-Brief für Reports", "Monatsberichte werden in einen strukturierten Analyse-Prompt übersetzt, damit Management und Teams schneller nächste Schritte ableiten können."],
-      ["Priorisierte Maßnahmenliste", "Teams wissen, was jetzt, diese Woche und strategisch wichtig ist."]
-    ]
+    question: "Sind alle Quellen in jedem Paket enthalten?",
+    answer:
+      "Nein. Welche Quellen angebunden oder beobachtet werden, hängt von Paket, Branche, Verfügbarkeit und individuellem Setup ab."
   },
   {
-    name: "Enterprise",
-    fit: "Für komplexe Organisationen.",
-    value: "Reputation wird als Managementsystem über Standorte, Teams und Risiken gesteuert.",
-    setup: "Initial Setup ab 50.000 EUR",
-    price: "ab 500 EUR / Monat",
-    features: [
-      ["Individuelles Setup", "Datenquellen, Standorte, Verantwortlichkeiten und Reportingwege werden sauber modelliert."],
-      ["Multi-Location Cockpit", "Führungsteams sehen, welche Standorte Vertrauen gewinnen und wo Risiken entstehen."],
-      ["Custom Alerts", "Warnlogik wird nach Risiko, Standort, Thema, Plattform und Verantwortlichkeit aufgebaut."],
-      ["Management Dashboards", "Geschäftsführung, Marketing, Operations und Standortleitung erhalten passende Lagebilder."],
-      ["Integrationsplanung", "Bestehende Systeme, Datenquellen und Reporting-Anforderungen werden in die Umsetzung einbezogen."],
-      ["Enterprise Onboarding", "Workflows, Rollen, Trainings und Reporting-Rhythmus werden als Implementierungsprojekt geplant."]
-    ]
+    question: "Was ist der Unterschied zwischen Monitoring und Reputationssteuerung?",
+    answer:
+      "Monitoring zeigt, was passiert. Reputationssteuerung bewertet Muster, priorisiert Risiken und übersetzt Signale in Prozesse, Reports und Maßnahmen."
+  },
+  {
+    question: "Warum ist Enterprise individuell?",
+    answer:
+      "Enterprise hängt von Standortanzahl, Datenquellen, Integrationen, Rollen, Reporting-Anforderungen und Onboarding-Umfang ab und wird deshalb als Implementierungsprojekt geplant."
   }
 ];
 
@@ -61,43 +36,59 @@ export default function PackagesPage() {
   return (
     <main>
       <JsonLd data={offerCatalogSchema()} />
+      <JsonLd data={faqSchema(packageFaqs)} />
       <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://reputationcloud.de" }, { name: "Pakete", url: "https://reputationcloud.de/pakete" }])} />
       <section className="bg-navy-950 px-4 py-20 text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-trust-500">Pakete</p>
-          <h1 className="max-w-5xl text-5xl font-semibold tracking-tight">Pakete nach Reifegrad Ihrer Reputation.</h1>
+          <h1 className="max-w-5xl text-5xl font-semibold tracking-tight">Pakete, die mit Ihrer Reputationsreife wachsen.</h1>
           <p className="mt-5 max-w-3xl leading-8 text-slate-300">
-            Ob erstes Monitoring, aktive Reputationssteuerung oder Enterprise-Cockpit: ReputationCloud wird nach Risiko, Standortstruktur und Entscheidungsbedarf aufgebaut.
+            Starten Sie mit sauberem Monitoring, erweitern Sie zu aktiver Reputationssteuerung und bauen Sie bei Bedarf ein individuelles Enterprise-Cockpit für Standorte, Teams und Management.
+          </p>
+          <p className="mt-6 max-w-4xl rounded-xl border border-trust-500/25 bg-trust-500/10 p-4 font-semibold leading-7 text-white">
+            Standard zeigt, was passiert. Growth hilft, daraus Maßnahmen zu machen. Enterprise macht Reputation steuerbar über komplexe Strukturen.
           </p>
         </div>
       </section>
 
       <Section>
         <KurzErklaert
-          title="Welches Paket passt?"
-          text="Standard schafft Sichtbarkeit, Growth macht Reputation operativ steuerbar, Enterprise übersetzt Reputation in ein Managementsystem für mehrere Standorte, Teams und Risiken."
+          title="Was unterscheidet die Pakete?"
+          text="Standard schafft zentrale Sichtbarkeit. Growth ergänzt aktive Reputationsprozesse, Reports und KI-Briefs. Enterprise erweitert das System für mehrere Standorte, Integrationen, Rollen, Alerts und Management-Reporting."
         />
       </Section>
 
       <Section className="bg-white">
-        <SectionHeader eyebrow="Paketwahl" title="Wählen Sie nach Entscheidungsbedarf, nicht nach Feature-Liste." />
+        <SectionHeader eyebrow="Paketstruktur" title="Von Monitoring-Grundlage bis Enterprise-Cockpit." />
         <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-3">
-          {plans.map((plan) => (
-            <article key={plan.name} className={`rounded-2xl border p-7 shadow-sm ${plan.highlight ? "border-trust-500 bg-navy-950 text-white shadow-glow" : "border-slate-200 bg-white text-navy-950"}`}>
-              <div className="mb-5">
-                <p className={`text-sm font-semibold ${plan.highlight ? "text-trust-500" : "text-trust-700"}`}>{plan.fit}</p>
-                <h2 className="mt-2 text-3xl font-semibold">{plan.name}</h2>
-                <p className={`mt-3 leading-7 ${plan.highlight ? "text-slate-300" : "text-slate-600"}`}>{plan.value}</p>
+          {packages.map((plan) => (
+            <article
+              key={plan.name}
+              className={`rounded-2xl border p-7 shadow-sm ${
+                plan.highlight ? "border-trust-500 bg-navy-950 text-white shadow-glow" : "border-slate-200 bg-white text-navy-950"
+              }`}
+            >
+              <div className="mb-5 flex items-start justify-between gap-4">
+                <div>
+                  <p className={`text-sm font-semibold ${plan.highlight ? "text-trust-500" : "text-trust-700"}`}>{plan.fit}</p>
+                  <h2 className="mt-2 text-3xl font-semibold">{plan.name}</h2>
+                </div>
+                {plan.highlight ? <span className="rounded-full bg-trust-500 px-3 py-1 text-xs font-semibold text-navy-950">Empfohlen</span> : null}
               </div>
-              <div className="mb-6 border-y border-current/10 py-5">
+              <p className={`leading-7 ${plan.highlight ? "text-slate-300" : "text-slate-600"}`}>{plan.description}</p>
+              <p className={`mt-5 rounded-xl p-4 text-sm font-semibold leading-6 ${plan.highlight ? "bg-white/8 text-white" : "bg-slate-50 text-navy-950"}`}>
+                {plan.value}
+              </p>
+              <div className="my-6 border-y border-current/10 py-5">
                 <p className={plan.highlight ? "text-sm text-slate-400" : "text-sm text-slate-500"}>{plan.setup}</p>
                 <p className="text-3xl font-semibold">{plan.price}</p>
               </div>
-              <ul className="space-y-4">
-                {plan.features.map(([title, text]) => (
-                  <li key={title}>
-                    <p className="font-semibold">{title}</p>
-                    <p className={`mt-1 text-sm leading-6 ${plan.highlight ? "text-slate-300" : "text-slate-600"}`}>{text}</p>
+              <p className={`mb-4 text-sm font-semibold ${plan.highlight ? "text-trust-500" : "text-trust-700"}`}>{plan.includesLabel}</p>
+              <ul className="space-y-3">
+                {plan.includes.map((feature) => (
+                  <li key={feature} className="flex gap-3 text-sm leading-6">
+                    <Check className="mt-1 h-4 w-4 flex-none text-trust-500" />
+                    <span className={plan.highlight ? "text-slate-200" : "text-slate-700"}>{feature}</span>
                   </li>
                 ))}
               </ul>
@@ -110,13 +101,13 @@ export default function PackagesPage() {
         <div className="mx-auto grid max-w-7xl gap-6 rounded-2xl bg-navy-950 p-8 text-white lg:grid-cols-[1fr_.9fr]">
           <div>
             <p className="text-sm font-semibold uppercase tracking-[0.18em] text-trust-500">Enterprise Setup</p>
-            <h2 className="mt-3 text-3xl font-semibold">Warum Enterprise Setup teuer sein kann.</h2>
+            <h2 className="mt-3 text-3xl font-semibold">Warum Enterprise individuell geplant wird</h2>
             <p className="mt-4 leading-8 text-slate-300">
-              Enterprise ist kein Standard-Account. Es geht um Datenquellen, Standorte, Integrationen, Workflows, Onboarding, Dashboards, Alert-Logik und ein Reporting-Modell, das zu Führung, Regionen und Teams passt.
+              Enterprise-Setups hängen von Standortanzahl, Datenquellen, Integrationen, Reporting-Anforderungen, Verantwortlichkeiten und Onboarding-Umfang ab. Deshalb wird die Lösung als Implementierungsprojekt geplant.
             </p>
           </div>
           <div className="grid gap-3 sm:grid-cols-2">
-            {["Datenquellen", "Standorte", "Integrationen", "Workflows", "Onboarding", "Dashboards", "Alert-Logik", "Reporting-Modell"].map((item) => (
+            {["Standortanzahl", "Datenquellen", "Integrationen", "Reporting", "Verantwortlichkeiten", "Onboarding", "Custom Alerts", "Management-Berichte"].map((item) => (
               <span key={item} className="rounded-lg border border-white/10 bg-white/[0.04] px-4 py-3 text-sm font-semibold text-slate-200">{item}</span>
             ))}
           </div>
@@ -126,11 +117,18 @@ export default function PackagesPage() {
       <Section className="bg-white">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-5 rounded-2xl border border-slate-200 bg-slate-50 p-8">
           <div>
-            <h2 className="text-2xl font-semibold text-navy-950">Nicht sicher, wo Sie starten?</h2>
-            <p className="mt-2 text-slate-600">Der Reputation Check zeigt, ob Sichtbarkeit, Wettbewerberdruck oder Standortlogik zuerst wichtig ist.</p>
+            <h2 className="text-2xl font-semibold text-navy-950">Unsicher, welches Paket passt?</h2>
+            <p className="mt-2 max-w-2xl text-slate-600">
+              Starten Sie mit dem Reputation Check. Danach sehen wir, ob Monitoring, aktive Reputationssteuerung oder eine Enterprise-Struktur sinnvoll ist.
+            </p>
           </div>
           <CTAButton href="/reputation-check" variant="dark">Reputation Check anfordern</CTAButton>
         </div>
+      </Section>
+
+      <Section>
+        <SectionHeader eyebrow="FAQ" title="Häufige Fragen zu Paketen und Quellen" />
+        <FAQ items={packageFaqs} />
       </Section>
     </main>
   );
