@@ -11,7 +11,7 @@ export default function MethodPage() {
       <section className="bg-navy-950 px-4 py-20 text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-trust-500">Methode</p>
-          <h1 className="text-5xl font-semibold tracking-tight">Von oeffentlichen Signalen zu steuerbarer Reputation.</h1>
+          <h1 className="text-5xl font-semibold tracking-tight">Von öffentlichen Signalen zu steuerbarer Reputation.</h1>
         </div>
       </section>
       <Section>
@@ -29,4 +29,3 @@ export default function MethodPage() {
     </main>
   );
 }
-

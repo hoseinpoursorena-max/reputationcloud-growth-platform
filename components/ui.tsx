@@ -30,7 +30,7 @@ export function Footer() {
         <div>
           <div className="mb-4 text-xl font-semibold text-white">ReputationCloud</div>
           <p className="max-w-md text-sm leading-6">
-            Reputation Intelligence, Review Monitoring, Wettbewerbsvergleich, Alerting und Reporting fuer Unternehmen,
+            Reputation Intelligence, Review Monitoring, Wettbewerbsvergleich, Alerting und Reporting für Unternehmen,
             die Vertrauen als Management-Thema behandeln.
           </p>
         </div>
@@ -39,7 +39,7 @@ export function Footer() {
         <FooterList title="Commercial" links={[["Pakete", "/pakete"], ["Enterprise", "/enterprise"], ["Reputation Check", "/reputation-check"], ["Kontakt", "/kontakt"]]} />
       </div>
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs text-slate-500">
-        © 2026 ReputationCloud. Keine Fake-Bewertungen. Keine Loeschgarantie. Fokus auf Sichtbarkeit, Analyse und Handlung.
+        © 2026 ReputationCloud. Keine Fake-Bewertungen. Keine Löschgarantie. Fokus auf Sichtbarkeit, Analyse und Handlung.
       </div>
     </footer>
   );
@@ -161,9 +161,9 @@ export function DashboardMock({ compact = false }: { compact?: boolean }) {
           3 Themen brauchen heute Aufmerksamkeit
         </div>
         <div className="grid gap-2 text-sm text-slate-300 md:grid-cols-3">
-          <span>Antwortquote faellt in Hamburg.</span>
+          <span>Antwortquote fällt in Hamburg.</span>
           <span>Wettbewerber A gewinnt Bewertungsvolumen.</span>
-          <span>Muenchen Ost zeigt wiederkehrende Kritik.</span>
+          <span>München Ost zeigt wiederkehrende Kritik.</span>
         </div>
       </div>
     </div>
@@ -309,7 +309,7 @@ export function LeadForm() {
       <label className="grid gap-2 text-sm font-medium text-navy-950">
         Branche
         <select className={input} defaultValue="">
-          <option value="" disabled>Branche waehlen</option>
+          <option value="" disabled>Branche wählen</option>
           <option>Healthcare</option>
           <option>Hotels & Restaurants</option>
           <option>Autohaus & Werkstatt</option>
@@ -324,11 +324,11 @@ export function LeadForm() {
       <label className="grid gap-2 text-sm font-medium text-navy-950">
         Hauptproblem
         <select className={input} defaultValue="">
-          <option value="" disabled>Herausforderung waehlen</option>
+          <option value="" disabled>Herausforderung wählen</option>
           <option>Negative Bewertungen</option>
           <option>Zu wenige Bewertungen</option>
-          <option>Wettbewerber wirken staerker</option>
-          <option>Keine zentrale Uebersicht</option>
+          <option>Wettbewerber wirken stärker</option>
+          <option>Keine zentrale Übersicht</option>
           <option>Mehrere Standorte im Blick behalten</option>
           <option>Langsame Reaktion auf Feedback</option>
           <option>Anderes</option>
@@ -383,7 +383,7 @@ export function LocationOverview() {
 export function MonthlyActions() {
   return (
     <div className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-      <h3 className="mb-4 text-lg font-semibold text-navy-950">Priorisierte Massnahmen</h3>
+      <h3 className="mb-4 text-lg font-semibold text-navy-950">Priorisierte Maßnahmen</h3>
       <ul className="space-y-3">
         {actions.map((action) => (
           <li key={action} className="flex gap-3 text-sm leading-6 text-slate-700">
@@ -416,7 +416,7 @@ export function FAQ({ items }: { items: { question: string; answer: string }[] }
 export function KurzErklaert({ title, text }: { title: string; text: string }) {
   return (
     <div className="mx-auto max-w-4xl rounded-xl border border-trust-500/20 bg-trust-500/8 p-6">
-      <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-trust-700">Kurz erklaert</p>
+      <p className="mb-2 text-sm font-semibold uppercase tracking-[0.18em] text-trust-700">Kurz erklärt</p>
       <h2 className="text-xl font-semibold text-navy-950">{title}</h2>
       <p className="mt-3 leading-7 text-slate-700">{text}</p>
     </div>
@@ -443,7 +443,7 @@ export function ExternalSignal() {
         <h3 className="text-lg font-semibold text-navy-950">Sichtbarkeit wird zum Vertrauenssignal</h3>
       </div>
       <p className="text-sm leading-6 text-slate-600">
-        Kunden sehen nicht nur Sterne. Sie sehen Antwortverhalten, Aktualitaet, Plattformpraesenz, Wettbewerberdichte
+        Kunden sehen nicht nur Sterne. Sie sehen Antwortverhalten, Aktualität, Plattformpräsenz, Wettbewerberdichte
         und wiederkehrende Themen. ReputationCloud bringt diese Signale in eine steuerbare Struktur.
       </p>
     </div>

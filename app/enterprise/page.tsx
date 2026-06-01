@@ -1,15 +1,15 @@
 import { CTAButton, ImageSlot, JsonLd, Section, SectionHeader } from "@/components/ui";
 import { pageMetadata, serviceSchema } from "@/lib/seo";
 
-export const metadata = pageMetadata("Enterprise", "Reputation Management fuer komplexe Unternehmen und mehrere Standorte.", "/enterprise");
+export const metadata = pageMetadata("Enterprise", "Reputation Management für komplexe Unternehmen und mehrere Standorte.", "/enterprise");
 
 export default function EnterprisePage() {
   const items = [
     ["Wann Enterprise Sinn macht", "Wenn Reputation nicht nur Marketing, sondern Management-Risiko ist."],
-    ["Multi-Location Needs", "Standorte, Regionen und Markenbereiche muessen vergleichbar und steuerbar sein."],
-    ["Integrationen", "Datenquellen, Reportingwege und interne Systeme koennen in der Planung beruecksichtigt werden."],
+    ["Multi-Location Needs", "Standorte, Regionen und Markenbereiche müssen vergleichbar und steuerbar sein."],
+    ["Integrationen", "Datenquellen, Reportingwege und interne Systeme können in der Planung berücksichtigt werden."],
     ["Custom Alerts", "Warnlogik wird nach Risiko, Standort, Thema, Plattform und Verantwortlichkeit modelliert."],
-    ["Reporting", "Fuehrung, Marketing und Standortleitung erhalten unterschiedliche Lagebilder."],
+    ["Reporting", "Führung, Marketing und Standortleitung erhalten unterschiedliche Lagebilder."],
     ["Onboarding", "Setup, Prozesse und Verantwortlichkeiten werden als Implementierungsprojekt aufgesetzt."]
   ];
   return (
@@ -19,7 +19,7 @@ export default function EnterprisePage() {
         <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-2">
           <div>
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-trust-500">Enterprise</p>
-            <h1 className="text-5xl font-semibold tracking-tight">Reputation Management fuer komplexe Unternehmen und mehrere Standorte</h1>
+            <h1 className="text-5xl font-semibold tracking-tight">Reputation Management für komplexe Unternehmen und mehrere Standorte</h1>
             <p className="mt-5 leading-8 text-slate-300">
               Wenn Reputation nicht nur Marketing, sondern Management-Risiko ist, braucht es ein System, das Warnsignale,
               Standorte, Verantwortlichkeiten und Reports zusammenbringt.
@@ -43,4 +43,3 @@ export default function EnterprisePage() {
     </main>
   );
 }
-

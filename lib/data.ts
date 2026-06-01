@@ -20,7 +20,7 @@ export const site = {
   name: "ReputationCloud",
   url: "https://reputationcloud.de",
   description:
-    "ReputationCloud ist ein Reputation Intelligence, Review Monitoring, Competitor Benchmarking, Alerting und Reporting System fuer vertrauenssensitive Unternehmen."
+    "ReputationCloud ist ein Reputation Intelligence, Review Monitoring, Competitor Benchmarking, Alerting und Reporting System für vertrauenssensitive Unternehmen."
 };
 
 export const navItems = [
@@ -35,12 +35,12 @@ export const navItems = [
 export const productPillars = [
   {
     title: "Monitoring",
-    text: "Bewertungen, Portale, Feedback und lokale Sichtbarkeit werden in einer Lageansicht gebuendelt.",
+    text: "Bewertungen, Portale, Feedback und lokale Sichtbarkeit werden in einer Lageansicht gebündelt.",
     icon: Radar
   },
   {
     title: "Benchmarking",
-    text: "Wettbewerberdruck, Bewertungsdynamik und Sichtbarkeitsluecken werden vergleichbar.",
+    text: "Wettbewerberdruck, Bewertungsdynamik und Sichtbarkeitslücken werden vergleichbar.",
     icon: BarChart3
   },
   {
@@ -50,7 +50,7 @@ export const productPillars = [
   },
   {
     title: "Reporting",
-    text: "Management Reports uebersetzen Reputation in klare Lagebilder, Empfehlungen und naechste Schritte.",
+    text: "Management Reports übersetzen Reputation in klare Lagebilder, Empfehlungen und nächste Schritte.",
     icon: FileText
   }
 ];
@@ -60,7 +60,7 @@ export const features = [
   "Portal- und Plattformanalyse",
   "Competitor Gap View",
   "Survey- und Feedback Management",
-  "Sentiment- und Signalueberwachung",
+  "Sentiment- und Signalüberwachung",
   "Email-, SMS- und Alert-Konzept",
   "Reputation Reporting",
   "Enterprise Custom Logic",
@@ -72,7 +72,7 @@ export const features = [
   "Management Empfehlungen",
   "KI-ready Report Interpretation",
   "Local Presence Konzept",
-  "Trendvergleich ueber Zeit",
+  "Trendvergleich über Zeit",
   "Monatliche Action Checklist",
   "Rollenbasierte Szenarien",
   "Branchenspezifische Monitoring-Logik"
@@ -385,14 +385,14 @@ export const dashboardMetrics = [
   { label: "Reputation Score", value: "82/100", delta: "+4", icon: ShieldCheck },
   { label: "Neue Bewertungen", value: "34", delta: "+18%", icon: Star },
   { label: "Kritische Signale", value: "3", delta: "hoch", icon: AlertTriangle },
-  { label: "Wettbewerberdruck", value: "hoch", delta: "2 Luecken", icon: LineChart },
+  { label: "Wettbewerberdruck", value: "hoch", delta: "2 Lücken", icon: LineChart },
   { label: "Standorte mit Risiko", value: "2", delta: "priorisiert", icon: MapPinned }
 ];
 
 export const reviews = [
-  { source: "Google", rating: 2, text: "Lange Wartezeit, keine Rueckmeldung nach Beschwerde.", tone: "kritisch" },
-  { source: "Booking", rating: 5, text: "Sehr professioneller Service, schnelle Loesung vor Ort.", tone: "positiv" },
-  { source: "Portal", rating: 3, text: "Gute Leistung, aber Kommunikation koennte klarer sein.", tone: "neutral" }
+  { source: "Google", rating: 2, text: "Lange Wartezeit, keine Rückmeldung nach Beschwerde.", tone: "kritisch" },
+  { source: "Booking", rating: 5, text: "Sehr professioneller Service, schnelle Lösung vor Ort.", tone: "positiv" },
+  { source: "Portal", rating: 3, text: "Gute Leistung, aber Kommunikation könnte klarer sein.", tone: "neutral" }
 ];
 
 export const competitors = [
@@ -404,51 +404,51 @@ export const competitors = [
 export const locations = [
   { name: "Berlin Mitte", score: 88, status: "stabil", risk: "niedrig" },
   { name: "Hamburg Nord", score: 71, status: "beobachten", risk: "mittel" },
-  { name: "Muenchen Ost", score: 68, status: "kritisch", risk: "hoch" },
-  { name: "Koeln Zentrum", score: 84, status: "stabil", risk: "niedrig" }
+  { name: "München Ost", score: 68, status: "kritisch", risk: "hoch" },
+  { name: "Köln Zentrum", score: 84, status: "stabil", risk: "niedrig" }
 ];
 
 export const actions = [
-  "Antwortprozess fuer kritische Google-Bewertungen innerhalb von 24 Stunden definieren.",
-  "Feedback-Anfrage nach positivem Servicekontakt automatisiert anstossen.",
+  "Antwortprozess für kritische Google-Bewertungen innerhalb von 24 Stunden definieren.",
+  "Feedback-Anfrage nach positivem Servicekontakt automatisiert anstoßen.",
   "Wettbewerber A bei Bewertungsvolumen und Antwortquote gezielt beobachten.",
-  "Standort Muenchen Ost in den naechsten 14 Tagen operativ nachfassen."
+  "Standort München Ost in den nächsten 14 Tagen operativ nachfassen."
 ];
 
 export const processSteps = [
-  { title: "Monitor", text: "Relevante Bewertungen, Portale, Wettbewerber und Feedbackkanaele werden laufend beobachtet.", icon: Radar },
-  { title: "Understand", text: "Signale werden nach Ursache, Tonalitaet, Plattform, Standort und Business-Kontext eingeordnet.", icon: Activity },
+  { title: "Monitor", text: "Relevante Bewertungen, Portale, Wettbewerber und Feedbackkanäle werden laufend beobachtet.", icon: Radar },
+  { title: "Understand", text: "Signale werden nach Ursache, Tonalität, Plattform, Standort und Business-Kontext eingeordnet.", icon: Activity },
   { title: "Prioritize", text: "Nicht jede Bewertung ist gleich wichtig. ReputationCloud trennt Rauschen von Risiko.", icon: ClipboardCheck },
-  { title: "Respond", text: "Teams erhalten Struktur fuer Antworten, Eskalationen und Service Recovery.", icon: MessageSquare },
-  { title: "Improve", text: "Wiederkehrende Muster werden in Massnahmen uebersetzt, die Vertrauen planbarer verbessern.", icon: Sparkles },
-  { title: "Report", text: "Reports machen Fortschritt, Luecken und naechste Entscheidungen managementfaehig.", icon: FileText }
+  { title: "Respond", text: "Teams erhalten Struktur für Antworten, Eskalationen und Service Recovery.", icon: MessageSquare },
+  { title: "Improve", text: "Wiederkehrende Muster werden in Maßnahmen übersetzt, die Vertrauen planbarer verbessern.", icon: Sparkles },
+  { title: "Report", text: "Reports machen Fortschritt, Lücken und nächste Entscheidungen managementfähig.", icon: FileText }
 ];
 
 export const faqs = [
   {
     question: "Was ist ReputationCloud?",
     answer:
-      "ReputationCloud ist ein Reputation- und Wettbewerbsbeobachtungssystem fuer Unternehmen, die Bewertungen, Feedback, Vertrauenssignale und Risiken zentral sehen und schneller darauf reagieren moechten."
+      "ReputationCloud ist ein Reputation- und Wettbewerbsbeobachtungssystem für Unternehmen, die Bewertungen, Feedback, Vertrauenssignale und Risiken zentral sehen und schneller darauf reagieren möchten."
   },
   {
-    question: "Loescht ReputationCloud negative Bewertungen?",
+    question: "Löscht ReputationCloud negative Bewertungen?",
     answer:
-      "Nein. ReputationCloud ist kein Loeschversprechen und kein Fake-Bewertungsdienst. Der Fokus liegt auf Monitoring, Analyse, Priorisierung, Reaktion und Reporting."
+      "Nein. ReputationCloud ist kein Löschversprechen und kein Fake-Bewertungsdienst. Der Fokus liegt auf Monitoring, Analyse, Priorisierung, Reaktion und Reporting."
   },
   {
-    question: "Fuer wen eignet sich ReputationCloud?",
+    question: "Für wen eignet sich ReputationCloud?",
     answer:
-      "Fuer Unternehmen, bei denen Vertrauen direkte Auswirkungen auf Anfragen, Buchungen, Termine, Filialleistung oder lokale Wettbewerbsfaehigkeit hat."
+      "Für Unternehmen, bei denen Vertrauen direkte Auswirkungen auf Anfragen, Buchungen, Termine, Filialleistung oder lokale Wettbewerbsfähigkeit hat."
   },
   {
     question: "Was macht den KI-Brief besonders?",
     answer:
-      "Der KI-Brief bereitet Reportdaten so auf, dass ein KI-Assistent die Lage, Risiken, Wettbewerberluecken und naechsten Massnahmen strukturiert analysieren kann."
+      "Der KI-Brief bereitet Reportdaten so auf, dass ein KI-Assistent die Lage, Risiken, Wettbewerberlücken und nächsten Maßnahmen strukturiert analysieren kann."
   }
 ];
 
 export const roleScenarios = [
-  { role: "Inhaber", need: "sieht Risiken, Umsatzwirkung und Prioritaeten ohne Plattformwechsel.", icon: Building2 },
+  { role: "Inhaber", need: "sieht Risiken, Umsatzwirkung und Prioritäten ohne Plattformwechsel.", icon: Building2 },
   { role: "Marketing Lead", need: "versteht Sichtbarkeit, Wettbewerberdruck und Kampagnenhebel.", icon: Users },
-  { role: "Standortleitung", need: "bekommt klare Aufgaben fuer Feedback, Antworten und lokale Verbesserung.", icon: ClipboardCheck }
+  { role: "Standortleitung", need: "bekommt klare Aufgaben für Feedback, Antworten und lokale Verbesserung.", icon: ClipboardCheck }
 ];

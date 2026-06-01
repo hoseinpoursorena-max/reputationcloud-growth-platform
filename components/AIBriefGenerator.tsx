@@ -16,51 +16,51 @@ Rolle:
 Du bist ein strategischer Reputation- und Customer-Experience-Analyst. Analysiere den folgenden ReputationCloud Monatsreport und erstelle einen ${briefType} mit klaren Entscheidungen, Risiken und nächsten Maßnahmen.
 
 Aktuelle Gesamtlage:
-- Reputation Score: 82/100, Trend positiv gegenueber dem Vormonat.
+- Reputation Score: 82/100, Trend positiv gegenüber dem Vormonat.
 - Neue Bewertungen: 34, davon 6 mit kritischen Signalen.
-- Kritische Signale konzentrieren sich auf Antwortgeschwindigkeit, Wartezeit und Standort Muenchen Ost.
-- Wettbewerberdruck ist hoch, weil Wettbewerber A mehr Bewertungsvolumen und eine hoehere Antwortquote erzielt.
+- Kritische Signale konzentrieren sich auf Antwortgeschwindigkeit, Wartezeit und Standort München Ost.
+- Wettbewerberdruck ist hoch, weil Wettbewerber A mehr Bewertungsvolumen und eine höhere Antwortquote erzielt.
 
 Positive Entwicklungen:
-- Mehr positive Rueckmeldungen zur Servicequalitaet und Professionalitaet.
+- Mehr positive Rückmeldungen zur Servicequalität und Professionalität.
 - Standort Berlin Mitte stabilisiert sich mit Score 88/100.
 - Bewertungsvolumen steigt um 18 Prozent.
 
 Kritische Themen:
 - 3 Themen brauchen kurzfristige Aufmerksamkeit: Antwortquote, wiederkehrende Wartezeit-Kritik, Wettbewerbervorsprung.
-- Standort Muenchen Ost liegt bei 68/100 und sollte operativ priorisiert werden.
+- Standort München Ost liegt bei 68/100 und sollte operativ priorisiert werden.
 - Kritische Bewertungen bleiben teilweise zu lange unbeantwortet.
 
 Wettbewerbervergleich:
 - Unser Score: 82/100.
-- Wettbewerber A: 86/100 und staerkeres Bewertungsvolumen.
+- Wettbewerber A: 86/100 und stärkeres Bewertungsvolumen.
 - Wettbewerber B: 78/100, aber geringerer Druck.
 
-Risiken mit Prioritaet:
-1. Oeffentlich sichtbare Kritik ohne schnelle Antwort.
-2. Standortbezogene Vertrauensluecken.
-3. Wettbewerber wirkt aktiver und praesenter.
+Risiken mit Priorität:
+1. Öffentlich sichtbare Kritik ohne schnelle Antwort.
+2. Standortbezogene Vertrauenslücken.
+3. Wettbewerber wirkt aktiver und präsenter.
 
-Empfehlungen fuer die naechsten 30 Tage:
-- Antwortprozess fuer kritische Bewertungen innerhalb von 24 Stunden verbindlich machen.
-- Feedback-Anfragen nach positiven Kontakten systematisch ausloesen.
-- Muenchen Ost mit Standortleitung und Service-Team nachfassen.
+Empfehlungen für die nächsten 30 Tage:
+- Antwortprozess für kritische Bewertungen innerhalb von 24 Stunden verbindlich machen.
+- Feedback-Anfragen nach positiven Kontakten systematisch auslösen.
+- München Ost mit Standortleitung und Service-Team nachfassen.
 - Wettbewerber A bei Bewertungsvolumen, Antwortquote und Themenschwerpunkten beobachten.
-- Monatliche Massnahmenliste im Management-Meeting pruefen.
+- Monatliche Maßnahmenliste im Management-Meeting prüfen.
 
 Fragen, die du beantworten sollst:
-- Welche 3 Massnahmen haben die hoechste Wirkung auf Vertrauen und Conversion?
+- Welche 3 Maßnahmen haben die höchste Wirkung auf Vertrauen und Conversion?
 - Welche Risiken sollten sofort eskaliert werden?
 - Welche Muster deuten auf operative Ursachen hin?
-- Wie sollte ein Management Summary in 6 Saetzen lauten?
+- Wie sollte ein Management Summary in 6 Sätzen lauten?
 - Welche Antwort- und Feedbackprozesse sollten standardisiert werden?
 
 Erstelle bitte:
 1. Eine knappe Management-Zusammenfassung.
 2. Eine priorisierte Handlungsliste.
 3. Eine Risikoanalyse nach Dringlichkeit.
-4. Vorschlaege fuer Antwort- und Feedbackprozesse.
-5. Drei Fragen, die das Team intern klaeren sollte.
+4. Vorschläge für Antwort- und Feedbackprozesse.
+5. Drei Fragen, die das Team intern klären sollte.
 
 Brief-Fokus:
 ${briefType === "Management Brief" ? "- Verdichte die Lage für Geschäftsführung und Standortleitung.\n- Zeige finanzielle und operative Risiken ohne Dramatisierung.\n- Priorisiere Entscheidungen." : ""}
@@ -82,11 +82,11 @@ ${briefType === "Customer Experience Brief" ? "- Analysiere, welche Kontaktpunkt
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-trust-600">KI-Brief Generator</p>
           <h3 className="mt-2 text-2xl font-semibold text-navy-950">Report als KI-Brief aufbereiten</h3>
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            Erzeugt einen strukturierten deutschen Prompt, der Reportdaten in Lagebild, Risiken, Wettbewerberluecken und Massnahmen uebersetzt.
+            Erzeugt einen strukturierten deutschen Prompt, der Reportdaten in Lagebild, Risiken, Wettbewerberlücken und Maßnahmen übersetzt.
           </p>
         </div>
         {!panel ? (
-          <button onClick={() => setOpen(false)} className="rounded-lg border border-slate-200 p-2 text-slate-500 hover:text-navy-950" aria-label="Schliessen">
+          <button onClick={() => setOpen(false)} className="rounded-lg border border-slate-200 p-2 text-slate-500 hover:text-navy-950" aria-label="Schließen">
             <X className="h-5 w-5" />
           </button>
         ) : null}

@@ -1,7 +1,7 @@
 import { CTAButton, Section } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("Kontakt", "Kontakt zu ReputationCloud fuer Reputation Check, Growth Paket oder Enterprise Beratung.", "/kontakt");
+export const metadata = pageMetadata("Kontakt", "Kontakt zu ReputationCloud für Reputation Check, Growth Paket oder Enterprise Beratung.", "/kontakt");
 
 export default function ContactPage() {
   const input = "rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm outline-none transition focus:border-trust-500 focus:ring-4 focus:ring-trust-500/10";
@@ -10,19 +10,19 @@ export default function ContactPage() {
       <section className="bg-navy-950 px-4 py-20 text-white sm:px-6 lg:px-8">
         <div className="mx-auto max-w-5xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-trust-500">Kontakt</p>
-          <h1 className="text-5xl font-semibold tracking-tight">Lassen Sie uns ueber Reputation als Wachstumssystem sprechen.</h1>
+          <h1 className="text-5xl font-semibold tracking-tight">Lassen Sie uns über Reputation als Wachstumssystem sprechen.</h1>
           <p className="mt-5 leading-8 text-slate-300">
-            Fuer Reputation Check, Pakete, Enterprise Planung oder technische Handoff-Gespraeche.
+            Für Reputation Check, Pakete, Enterprise Planung oder technische Handoff-Gespräche.
           </p>
         </div>
       </section>
       <Section>
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[.8fr_1.2fr]">
           <div className="rounded-2xl bg-navy-950 p-7 text-white">
-            <h2 className="text-2xl font-semibold">Passende Gespraechsanlaesse</h2>
+            <h2 className="text-2xl font-semibold">Passende Gesprächsanlässe</h2>
             <ul className="mt-6 space-y-4 text-sm leading-6 text-slate-300">
-              <li>Sie moechten einen kostenlosen Reputation Check.</li>
-              <li>Sie brauchen eine Growth-Struktur fuer Feedback und Reviews.</li>
+              <li>Sie möchten einen kostenlosen Reputation Check.</li>
+              <li>Sie brauchen eine Growth-Struktur für Feedback und Reviews.</li>
               <li>Sie planen Multi-Location Reporting oder Enterprise Logik.</li>
               <li>Sie wollen die Plattform technisch weiterentwickeln.</li>
             </ul>
@@ -38,7 +38,7 @@ export default function ContactPage() {
             <label className="grid gap-2 text-sm font-medium text-navy-950 md:col-span-2">
               Anliegen
               <select className={input} defaultValue="">
-                <option value="" disabled>Anliegen waehlen</option>
+                <option value="" disabled>Anliegen wählen</option>
                 <option>Reputation Check</option>
                 <option>Standard / Growth Paket</option>
                 <option>Enterprise Beratung</option>
@@ -58,4 +58,3 @@ export default function ContactPage() {
     </main>
   );
 }
-

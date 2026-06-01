@@ -1,7 +1,7 @@
 import { CTAButton, ImageSlot, KurzErklaert, Section } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("About", "Philosophie von ReputationCloud: Monitoring allein reicht nicht, Business-Kontext und Handlung zaehlen.", "/about");
+export const metadata = pageMetadata("About", "Philosophie von ReputationCloud: Monitoring allein reicht nicht, Business-Kontext und Handlung zählen.", "/about");
 
 export default function AboutPage() {
   return (
@@ -12,22 +12,22 @@ export default function AboutPage() {
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-trust-500">About</p>
             <h1 className="text-5xl font-semibold tracking-tight">Monitoring allein reicht nicht.</h1>
             <p className="mt-5 leading-8 text-slate-300">
-              ReputationCloud entsteht aus einer einfachen Beobachtung: Unternehmen sehen oeffentliche Kritik oft zu spaet,
-              verstehen sie zu isoliert und uebersetzen sie zu selten in konkrete Massnahmen.
+              ReputationCloud entsteht aus einer einfachen Beobachtung: Unternehmen sehen öffentliche Kritik oft zu spät,
+              verstehen sie zu isoliert und übersetzen sie zu selten in konkrete Maßnahmen.
             </p>
           </div>
           <ImageSlot label="Team / brand visual placeholder" dark className="min-h-80" />
         </div>
       </section>
       <Section>
-        <KurzErklaert title="Warum ReputationCloud?" text="Weil Vertrauen heute vor dem ersten Kontakt entsteht und Unternehmen ein System brauchen, das Signale nicht nur sammelt, sondern priorisiert und handlungsfaehig macht." />
+        <KurzErklaert title="Warum ReputationCloud?" text="Weil Vertrauen heute vor dem ersten Kontakt entsteht und Unternehmen ein System brauchen, das Signale nicht nur sammelt, sondern priorisiert und handlungsfähig macht." />
       </Section>
       <Section className="bg-white">
         <div className="mx-auto grid max-w-7xl gap-5 md:grid-cols-3">
           {[
             ["Business-Kontext", "Bewertungen werden nach Wirkung auf Anfrage, Buchung, Termin oder Standortleistung betrachtet."],
-            ["Actionability", "Aus Signalen werden Prioritaeten, Verantwortlichkeiten und Monatsmassnahmen."],
-            ["Saubere Haltung", "Keine Fake-Bewertungen, keine unrealistischen Loeschversprechen, kein leeres KI-Theater."]
+            ["Actionability", "Aus Signalen werden Prioritäten, Verantwortlichkeiten und Monatsmaßnahmen."],
+            ["Saubere Haltung", "Keine Fake-Bewertungen, keine unrealistischen Löschversprechen, kein leeres KI-Theater."]
           ].map(([title, text]) => (
             <div key={title} className="rounded-xl border border-slate-200 bg-slate-50 p-6">
               <h2 className="text-xl font-semibold text-navy-950">{title}</h2>
@@ -38,7 +38,7 @@ export default function AboutPage() {
       </Section>
       <Section>
         <div className="mx-auto max-w-4xl rounded-2xl bg-navy-950 p-8 text-white">
-          <h2 className="text-2xl font-semibold">Bereit fuer ein erstes Lagebild?</h2>
+          <h2 className="text-2xl font-semibold">Bereit für ein erstes Lagebild?</h2>
           <p className="mt-4 text-slate-300">Der kostenlose Check ist der einfachste Einstieg in die ReputationCloud Logik.</p>
           <div className="mt-6"><CTAButton href="/reputation-check">Check anfordern</CTAButton></div>
         </div>
@@ -46,4 +46,3 @@ export default function AboutPage() {
     </main>
   );
 }
-
